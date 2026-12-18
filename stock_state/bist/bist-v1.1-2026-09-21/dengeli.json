@@ -1,16 +1,18 @@
 {
-  "cash": 45510.284900000006,
+  "cash": 32452.289950000006,
   "positions": {
     "SAHOL.IS": 170.0,
     "TUPRS.IS": 60.0,
-    "AKBNK.IS": 245.0
+    "AKBNK.IS": 245.0,
+    "HEKTS.IS": 8755.0
   },
   "cost_basis": {
     "SAHOL.IS": 14949.434499999998,
     "TUPRS.IS": 21292.270999999997,
-    "AKBNK.IS": 14972.207249999998
+    "AKBNK.IS": 14972.207249999998,
+    "HEKTS.IS": 13057.994949999998
   },
   "realized_pnl": -3275.8023499999963,
-  "friction_paid": 151.83509999999995,
-  "trades": 10
+  "friction_paid": 164.88004999999995,
+  "trades": 11
 }
